@@ -2,10 +2,10 @@
   "name": "milo-by-poetic",
   "displayName": "Milo by Poetic",
   "version": "1.1.0",
-  "description": "Practice one problem at a time, turn lessons into flashcards, and see what is due in your Milo decks.",
+  "description": "Master any topic with guided worked examples and one-at-a-time practice, then turn what you learn into spaced-repetition flashcards in Milo.",
   "author": { "name": "Poetic", "email": "hi@poetic.sh", "url": "https://milo.poetic.sh" },
   "homepage": "https://milo.poetic.sh",
   "privacyPolicyUrl": "https://milo.poetic.sh/chatgpt/privacy",
   "license": "Proprietary",
-  "keywords": ["tutoring", "flashcards", "spaced repetition", "study"]
+  "keywords": ["tutoring", "flashcards", "spaced repetition", "active recall", "study", "learning"]
 }
