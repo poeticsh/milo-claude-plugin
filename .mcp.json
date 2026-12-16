@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "milo": { "type": "http", "url": "https://milo.poetic.sh/mcp/chatgpt" }
+  }
+}

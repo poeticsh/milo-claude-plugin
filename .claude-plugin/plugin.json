@@ -1,0 +1,11 @@
+{
+  "name": "milo",
+  "displayName": "Milo",
+  "version": "1.1.0",
+  "description": "Practice one problem at a time, turn lessons into flashcards, and see what is due in your Milo decks.",
+  "author": { "name": "Poetic", "email": "hi@poetic.sh", "url": "https://milo.poetic.sh" },
+  "homepage": "https://milo.poetic.sh",
+  "privacyPolicyUrl": "https://milo.poetic.sh/chatgpt/privacy",
+  "license": "Proprietary",
+  "keywords": ["tutoring", "flashcards", "spaced repetition", "study"]
+}
