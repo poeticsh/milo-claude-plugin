@@ -6,7 +6,7 @@ Turn Claude into a structured personal tutor connected to your Milo study worksp
 
 ## What you can do
 
-- **Learn along your prerequisite skill tree** — Ask Claude to teach from a deck's Milo skill tree so lessons follow the exact concepts you need first, catch missing prerequisites before you get stuck, and link new practice cards straight back to the skills in your graph.
+- **See where you are** — Each lesson opens with a skill tree drawn in chat. Claude marks your current step, draws graphs when they help, and updates the tree as you go. Ask to use a specific Milo deck's tree if you want to follow it instead.
 - **Guided practice that sticks** — Master one skill at a time with worked examples, step-by-step feedback, and automatic reteaching when a step trips you up.
 - **Turn any lesson into flashcards** — Preview clean, standalone flashcards matched to your deck's style, check for duplicates, and save only what you approve.
 - **Stay ahead of your review queue** — Check what is due today, search across your Milo decks, and spot cards you keep missing so you know what to revisit next.
