@@ -20,12 +20,14 @@ Turn Claude into a structured personal tutor connected to your Milo study worksp
 
 ## Getting started
 
-Connect **Milo** under **Connectors** and sign in with the Google account you use for [Milo](https://milo.poetic.sh). In Claude Code, run `/mcp` to authenticate. The shared endpoint ends in `/mcp/chatgpt` and connects directly to Poetic, not to OpenAI.
+Start with `/milo-by-poetic:tutor Teach me augmented matrices`. Practice works without a Milo account.
+
+For workspace actions, connect **Milo** under **Connectors** and sign in with the Google account you use for [Milo](https://milo.poetic.sh). In Claude Code, run `/mcp` to authenticate. The shared endpoint ends in `/mcp/chatgpt` and connects directly to Poetic, not to OpenAI.
 
 ## Privacy and permissions
 
-Lessons start without reading your decks; ask explicitly if you want a lesson to use a named deck's skill tree. Claude writes and grades practice problems (and can make mistakes), while Milo checks reported progress. In-chat practice does not change your review schedule.
+The tutor skill keeps grading and streaks in Claude, without sending attempts to Milo or changing your review schedule. Claude can make mistakes. Requesting a skill tree sends the topic and deck name to Milo.
 
-Milo receives tool inputs such as your topic, problem identifiers, outcomes, search queries, and draft cards. This connection can read your decks, cards, skill trees, and study progress, and can add Basic flashcards and new personal decks. It cannot edit or delete existing cards. You can revoke access anytime in Milo under **Settings > Manage access**.
+Milo receives tool inputs for requested actions, including search queries and draft cards for previews. This connection can read your decks, cards, skill trees, and study progress, and can add, edit, or delete flashcards and create new personal decks. You can revoke access anytime in Milo under **Settings > Manage access**.
 
 [Support](https://milo.poetic.sh/chatgpt/support) | [Privacy](https://milo.poetic.sh/chatgpt/privacy) | [Terms](https://milo.poetic.sh/chatgpt/terms) | hi@poetic.sh

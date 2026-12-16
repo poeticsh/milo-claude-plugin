@@ -1,10 +1,13 @@
 {
   "name": "milo-by-poetic",
   "displayName": "Milo by Poetic",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Learn with worked examples, one-at-a-time practice, and your Milo prerequisite skill tree — then turn lessons into spaced-repetition flashcards.",
   "author": { "name": "Poetic", "email": "hi@poetic.sh", "url": "https://milo.poetic.sh" },
   "homepage": "https://milo.poetic.sh",
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://milo.poetic.sh/chatgpt/support",
+  "termsOfServiceUrl": "https://milo.poetic.sh/chatgpt/terms",
   "privacyPolicyUrl": "https://milo.poetic.sh/chatgpt/privacy",
   "license": "Proprietary",
   "keywords": ["tutoring", "skill tree", "flashcards", "spaced repetition", "active recall", "study"]
