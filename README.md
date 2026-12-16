@@ -6,15 +6,16 @@ Turn Claude into a structured personal tutor connected to your Milo study worksp
 
 ## What you can do
 
-- **Guided practice that sticks** — Learn one skill at a time with worked examples, step-by-step feedback, and automatic reteaching when a step trips you up.
+- **Learn along your prerequisite skill tree** — Ask Claude to teach from a deck's Milo skill tree so lessons follow the exact concepts you need first, catch missing prerequisites before you get stuck, and link new practice cards straight back to the skills in your graph.
+- **Guided practice that sticks** — Master one skill at a time with worked examples, step-by-step feedback, and automatic reteaching when a step trips you up.
 - **Turn any lesson into flashcards** — Preview clean, standalone flashcards matched to your deck's style, check for duplicates, and save only what you approve.
 - **Stay ahead of your review queue** — Check what is due today, search across your Milo decks, and spot cards you keep missing so you know what to revisit next.
 
 ## Try asking Claude
 
-- "Use Milo to teach me augmented matrices. Walk me through one example, then give me one practice problem at a time."
-- "Use Milo to help me practice Bayes' theorem from scratch until I can solve two in a row on my own."
-- "Turn the key ideas from this conversation into three flashcards for my Biology deck. Show me both sides before saving."
+- "Use my Linear Algebra deck's skill tree in Milo to teach me augmented matrices, checking any prerequisites I need first."
+- "Use Milo to help me practice Bayes' theorem from scratch — one worked example, then one problem at a time."
+- "Turn the key ideas from this lesson into three flashcards for my Linear Algebra deck linked to the right skill. Show me both sides before saving."
 - "What is due in Milo today, and which cards in my Database Systems deck should I revisit?"
 
 ## Getting started
